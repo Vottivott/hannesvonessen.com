@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hannes von Essen · games and apps</title>
+<meta name="description" content="Hannes von Essen makes games and apps.">
+<meta property="og:title" content="Hannes von Essen">
+<meta property="og:description" content="Games and apps by Hannes von Essen.">
+<meta property="og:url" content="https://hannesvonessen.com/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://hannesvonessen.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --ink: #1d1c1a;
+    --muted: #6b6760;
+    --line: #dcd7cd;
+    --accent: #d2452c;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --ink: #ecebe6;
+      --muted: #9d9990;
+      --line: #2e2d2a;
+      --accent: #f0694f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); color: var(--ink); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 18vh 24px 48px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(2.4rem, 7vw, 3.4rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  .role {
+    margin: 10px 0 40px;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+  h2 {
+    margin: 48px 0 8px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+  }
+  p { margin: 0 0 16px; }
+  .soon {
+    padding: 16px 20px;
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    color: var(--muted);
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 48px;
+  }
+  nav a {
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  nav a:hover, nav a:focus-visible { border-color: var(--accent); color: var(--accent); }
+  footer {
+    max-width: 640px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hannes von Essen</h1>
+  <p class="role">Game and app developer</p>
+
+  <p>I make games and apps. My first game is in testing now and coming to Google Play soon. I'll write about it, and about what comes next, here.</p>
+
+  <h2>Games</h2>
+  <p class="soon">Coming soon to Google Play.</p>
+
+  <nav aria-label="Elsewhere">
+    <a href="https://www.youtube.com/@HannesVonEssen" rel="me">YouTube</a>
+    <a href="https://x.com/HannesVonEssen" rel="me">X</a>
+    <a href="mailto:hannesprogram@gmail.com">Email</a>
+  </nav>
+</main>
+<footer>© 2026 Hannes von Essen</footer>
+</body>
+</html>
