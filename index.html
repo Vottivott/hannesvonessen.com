@@ -109,8 +109,13 @@
   <nav aria-label="Elsewhere">
     <a href="https://www.youtube.com/@HannesVonEssen" rel="me">YouTube</a>
     <a href="https://x.com/HannesVonEssen" rel="me">X</a>
-    <a href="mailto:hannesprogram@gmail.com">Email</a>
+    <a id="mail" href="#" data-u="contact" data-d="hannesvonessen.com">Email</a>
   </nav>
+  <script>
+    // the address put together here, so it isn't in the page for scrapers to read
+    const mail = document.getElementById('mail');
+    mail.href = 'mailto:' + mail.dataset.u + '@' + mail.dataset.d;
+  </script>
 </main>
 <footer>© 2026 Hannes von Essen</footer>
 </body>
